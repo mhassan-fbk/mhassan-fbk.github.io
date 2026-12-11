@@ -211,6 +211,15 @@
   .featured-pub .pbtn:hover{border-color:#5eead4;color:#5eead4}
   .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:.88rem;opacity:0;transition:all .3s;z-index:60}
   .toast.show{transform:translate(-50%,0);opacity:1}
+  .refs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .ref{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;transition:transform .25s, box-shadow .25s}
+  .ref:hover{transform:translateY(-3px);box-shadow:0 16px 36px -20px rgba(15,23,42,.3)}
+  .ref-av{flex-shrink:0;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
+  .ref strong{font-size:1.02rem}
+  .ref-role{color:var(--muted);font-size:.88rem;margin:2px 0 6px}
+  .ref a{font-family:var(--mono);font-size:.82rem;color:var(--accent);text-decoration:none}
+  .ref a:hover{text-decoration:underline}
+  @media (max-width:700px){.refs{grid-template-columns:1fr}}
   @media (max-width:860px){.featured-pub{grid-template-columns:1fr}.fp-art{max-width:320px}}
   @media (max-width:520px){.pub2{grid-template-columns:1fr;gap:12px}.thumb{width:48px;height:48px}}
   @media (max-width:860px){
@@ -575,7 +584,25 @@
       <span class="lang">English<span>C1</span></span>
       <span class="lang">Mandarin Chinese<span>basic</span></span>
     </div>
-    <p class="note reveal">References available on request.</p>
+    <h4 class="reveal" style="margin-top:48px">References</h4>
+    <div class="refs reveal">
+      <div class="ref">
+        <div class="ref-av">FR</div>
+        <div>
+          <strong>Prof. Fabio Remondino</strong>
+          <div class="ref-role">PhD supervisor · 3D Optical Metrology (3DOM), Fondazione Bruno Kessler, Italy</div>
+          <a href="mailto:remondino@fbk.eu">remondino@fbk.eu</a>
+        </div>
+      </div>
+      <div class="ref">
+        <div class="ref-av">CT</div>
+        <div>
+          <strong>Prof. Chin-Hung Teng</strong>
+          <div class="ref-role">Master's supervisor · Yuan Ze University, Taiwan</div>
+          <a href="mailto:chteng@saturn.yzu.edu.tw">chteng@saturn.yzu.edu.tw</a>
+        </div>
+      </div>
+    </div>
     <div class="reveal" style="margin-top:40px"><a class="btn primary" href="Muhammad_Hassan_CV.pdf" download>Download full CV (PDF)</a></div>
   </div>
 </section>
